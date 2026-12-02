@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff7fb" />
+    <meta
+      name="description"
+      content="LittleCraftland — Create, Color, Play! Explore fun DIY plaster painting kits for little artists."
+    />
+    <title>LittleCraftland | Create • Color • Play</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      🌈 Little hands, big imagination! Special festive offers available —
+      message us to know more.
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="LittleCraftland home">
+        <span class="brand-mark">✿</span>
+        <span
+          ><strong>LittleCraftland</strong
+          ><small>Create • Color • Play</small></span
+        >
+      </a>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav id="mainNav">
+        <a href="#home">Home</a><a href="#shop">Shop</a
+        ><a href="#how">How it works</a><a href="#about">Our story</a
+        ><a href="#faq">FAQs</a>
+        <a class="nav-cta" href="#shop">Explore kits <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow"
+            ><span class="sparkle">✦</span> LITTLE CREATORS, BIG DREAMS</span
+          >
+          <h1>
+            Let their<br /><span class="rainbow-text">creativity</span> bloom!
+          </h1>
+          <p>
+            Make happy little memories with our fun DIY plaster painting kits.
+            Pick a favourite, paint it your way, and proudly show off your
+            masterpiece!
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#shop"
+              >Explore our kits <span>→</span></a
+            ><a class="text-link" href="#how">How it works <span>↗</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="tiny-hearts">♥ ♥ ♥</span> Made for curious little hands
+            and creative big hearts.
+          </div>
+        </div>
+        <div
+          class="hero-art"
+          aria-label="Illustration of colourful craft supplies"
+        >
+          <div class="sunburst"></div>
+          <div class="floating f1">✦</div>
+          <div class="floating f2">♡</div>
+          <div class="floating f3">✿</div>
+          <div class="paint-card">
+            <div class="paint-title">MAKE<br />IT YOURS!</div>
+            <div class="paint-sub">A little colour<br />goes a long way.</div>
+            <div class="paint-smile">☺</div>
+          </div>
+          <div class="paint-pot pot-pink"><i></i></div>
+          <div class="paint-pot pot-yellow"><i></i></div>
+          <div class="paint-pot pot-blue"><i></i></div>
+          <div class="brush brush-one"></div>
+          <div class="brush brush-two"></div>
+          <div class="star-shape star-one">✦</div>
+          <div class="star-shape star-two">✧</div>
+          <div class="art-caption">CREATE • COLOR • PLAY</div>
+        </div>
+      </section>
+
+      <section class="trust-strip">
+        <div>
+          <span>🎨</span><b>Creative fun</b><small>For little artists</small>
+        </div>
+        <div>
+          <span>🌼</span><b>Made for making</b><small>Paint your own way</small>
+        </div>
+        <div>
+          <span>🎁</span><b>Gift-worthy</b><small>For birthdays & more</small>
+        </div>
+        <div>
+          <span>💛</span><b>Family moments</b><small>Create together</small>
+        </div>
+      </section>
+
+      <section class="section-wrap shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A LITTLE BOX OF HAPPINESS</span>
+            <h2>Find your <span class="rainbow-text">next favourite</span></h2>
+            <p>Choose a collection and let the colourful fun begin.</p>
+          </div>
+          <a class="text-link desktop-link" href="#contact"
+            >Need help choosing? ↗</a
+          >
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All kits</button>
+          <button class="filter" data-filter="christmas">Christmas</button>
+          <button class="filter" data-filter="flowers">Flowers</button>
+          <button class="filter" data-filter="insects">Insects</button>
+          <button class="filter" data-filter="dinosaurs">Dinosaurs</button>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="christmas">
+            <div class="product-art art-christmas">
+              <span class="product-tag">Festive favourite</span>
+              
+           <img class="productsimg" src="images/Christmas.jpeg" >
+            </div>
+            <div class="product-info">
+              <span class="category-label">CHRISTMAS COLLECTION</span>
+              <h3>Christmas Paint & Play Kit</h3>
+              <p>Festive shapes ready for a little holiday magic.</p>
+              <div class="product-bottom">
+                <span class="price">Ask for price</span
+                ><button
+                  class="small-order"
+                  data-product="Christmas Paint & Play Kit"
+                >
+                  Order on WhatsApp ↗
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="flowers">
+            <div class="product-art art-flowers">
+              <img class="productsimg" src="images/flower.jpeg" >
+            </div>
+            <div class="product-info">
+              <span class="category-label">FLOWER COLLECTION</span>
+              <h3>Bloom & Paint Kit</h3>
+              <p>Pretty floral pieces for bright, colourful creations.</p>
+              <div class="product-bottom">
+                <span class="price">Ask for price</span
+                ><button class="small-order" data-product="Bloom & Paint Kit">
+                  Order on WhatsApp ↗
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="insects">
+            <div class="product-art art-insects">
+               <img class="productsimg" src="images/insects.jpeg" >
+            </div>
+            <div class="product-info">
+              <span class="category-label">NATURE COLLECTION</span>
+              <h3>Little Bug Artist Kit</h3>
+              <p>Meet tiny garden friends and give them your colours.</p>
+              <div class="product-bottom">
+                <span class="price">Ask for price</span
+                ><button
+                  class="small-order"
+                  data-product="Little Bug Artist Kit"
+                >
+                  Order on WhatsApp ↗
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="dinosaurs">
+            <div class="product-art art-dino">
+              <span class="product-tag">Roarsome fun</span
+              >
+               <img class="productsimg" src="images/dino.jpeg" >
+            </div>
+            <div class="product-info">
+              <span class="category-label">DINO COLLECTION</span>
+              <h3>Dino Explorer Kit</h3>
+              <p>Prehistoric pals with a whole lot of personality.</p>
+              <div class="product-bottom">
+                <span class="price">Ask for price</span
+                ><button class="small-order" data-product="Dino Explorer Kit">
+                  Order on WhatsApp ↗
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="catalog-note">
+          These are starter product listings. Replace the names, photos and
+          prices with your exact products before publishing.
+        </p>
+      </section>
+
+      <section class="rainbow-banner">
+        <div class="rainbow-doodle">🌈</div>
+        <div>
+          <span class="eyebrow">LESS SCREEN TIME, MORE MAKE TIME</span>
+          <h2>Big smiles start with<br />a little bit of colour.</h2>
+          <p>
+            A lovely activity for birthdays, playdates, school activities and
+            cosy creative afternoons at home.
+          </p>
+        </div>
+        <a class="button button-white" href="#contact"
+          >Let's make something! ↗</a
+        >
+      </section>
+
+      <section class="section-wrap how-section" id="how">
+        <div class="section-heading centered">
+          <div>
+            <span class="eyebrow">EASY AS 1, 2, 3</span>
+            <h2>How the <span class="rainbow-text">fun begins</span></h2>
+            <p>
+              Your little artist is just a few steps away from their next
+              masterpiece.
+            </p>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-icon step-one">🛍️</div>
+            <span class="step-number">01</span>
+            <h3>Choose a kit</h3>
+            <p>Explore the collections and pick the shapes you love.</p>
+          </div>
+          <div class="step">
+            <div class="step-icon step-two">📦</div>
+            <span class="step-number">02</span>
+            <h3>Get creative</h3>
+            <p>Place your order and get your craft kit ready for fun.</p>
+          </div>
+          <div class="step">
+            <div class="step-icon step-three">🖌️</div>
+            <span class="step-number">03</span>
+            <h3>Paint & play</h3>
+            <p>Add your favourite colours and enjoy your creation!</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="section-wrap about-inner">
+          <div class="about-illustration">
+            <div class="about-circle">♡</div>
+            <span class="about-emoji ae1">🎨</span
+            ><span class="about-emoji ae2">🌈</span
+            ><span class="about-emoji ae3">🌻</span>
+            <div class="about-sticker">MADE WITH<br />LOTS OF LOVE</div>
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">HELLO FROM OUR LITTLE WORLD</span>
+            <h2>
+              Small business.<br /><span class="rainbow-text"
+                >Big creative dreams.</span
+              >
+            </h2>
+            <p>
+              Welcome to LittleCraftland! We believe the best memories are made
+              when little hands get busy creating. Our DIY plaster craft kits
+              invite children to explore colours, express their imagination and
+              enjoy screen-free creative time.
+            </p>
+            <p>
+              Thank you for supporting our small business and being part of our
+              colourful journey. 💛
+            </p>
+            <a class="button button-primary" href="#contact"
+              >Say hello to us ↗</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap faq-section" id="faq">
+        <div class="section-heading centered">
+          <div>
+            <span class="eyebrow">GOOD TO KNOW</span>
+            <h2>
+              Little questions, <span class="rainbow-text">happy answers</span>
+            </h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>What comes in a DIY plaster kit?<span>＋</span></summary>
+            <p>
+              Kit contents can vary by product. Please check the product
+              description or message us on WhatsApp to confirm exactly what is
+              included.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Are these kits suitable for all ages?<span>＋</span>
+            </summary>
+            <p>
+              Age recommendations depend on the product and materials included.
+              Adult supervision is recommended for young children. Please ask us
+              for the recommended age before ordering.
+            </p>
+          </details>
+          <details>
+            <summary>How can I place an order?<span>＋</span></summary>
+            <p>
+              Tap any WhatsApp order button, tell us which kit you like, and
+              we'll confirm availability, price, delivery charges and payment
+              details.
+            </p>
+          </details>
+          <details>
+            <summary>Do you offer delivery?<span>＋</span></summary>
+            <p>
+              Delivery availability, charges and estimated timelines will be
+              confirmed when you contact us.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-wrap contact-inner">
+          <div>
+            <span class="eyebrow">LET'S CHAT & CREATE</span>
+            <h2>
+              Ready for a little <span class="rainbow-text">crafty fun?</span>
+            </h2>
+            <p>
+              Have a question or want to order a kit? We'd love to hear from
+              you.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" id="whatsappMain" href="#"
+              >Chat on WhatsApp <span>↗</span></a
+            ><a
+              class="button button-outline"
+              href="https://www.instagram.com/_littlecraftland/"
+              target="_blank"
+              rel="noopener"
+              >Follow on Instagram ↗</a
+            ><small>Instagram: @_littlecraftland</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">✿</span
+          ><span
+            ><strong>LittleCraftland</strong
+            ><small>Create • Color • Play</small></span
+          ></a
+        >
+        <p>Made with colour, creativity & lots of love. 💛</p>
+        <div class="footer-links">
+          <a href="#shop">Shop</a><a href="#about">Our story</a
+          ><a href="#faq">FAQs</a
+          ><a
+            href="https://www.instagram.com/_littlecraftland/"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+        </div>
+      </div>
+      <div class="copyright">
+        © <span id="year"></span> LittleCraftland. All rights reserved.
+      </div>
+    </footer>
+    <a
+      class="floating-whatsapp"
+      id="whatsappFloat"
+      href="#"
+      aria-label="Chat with LittleCraftland on WhatsApp"
+      >☏</a
+    >
+    <script src="script.js"></script>
+  </body>
+</html>
