@@ -1,5 +1,5 @@
 // IMPORTANT: Replace the two settings below before publishing.
-const WHATSAPP_NUMBER = "919322596749"; // Country code + number, digits only. Example: 919876543210
+const WHATSAPP_NUMBER = "+919322596749"; // Country code + number, digits only. Example: 919876543210
 const ONLINE_PAYMENT_LINK = ""; // Optional: paste your verified UPI/payment link here if you have one.
 
 function whatsappUrl(message) {
